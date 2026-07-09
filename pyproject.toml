@@ -1,0 +1,22 @@
+[project]
+name = "typhoon-tracker"
+version = "0.1.0"
+description = "FastAPI backend for a typhoon tracking dashboard"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "fastapi>=0.116.0",
+    "httpx>=0.28.0",
+    "pydantic-settings>=2.10.0",
+    "uvicorn>=0.35.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.4.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["backend/tests"]

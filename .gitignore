@@ -1,0 +1,40 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.pyc
+
+# Node / Vite
+node_modules/
+frontend/dist/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Runtime data
+data/
+
+# Local development certificates
+certs/*.pem
+
+# Local screenshots and agent notes
+*.png
+docs/superpowers/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
